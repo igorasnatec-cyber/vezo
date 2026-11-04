@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Friday Vezo — Até 70% OFF em itens selecionados</title>
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1346028030725126');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1346028030725126&ev=PageView&noscript=1"/></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0E0D0C;--surface:#171512;--surface2:#211E1A;
+  --border:rgba(255,255,255,.08);--border2:rgba(255,255,255,.14);
+  --text:#F5F2EC;--muted:#B5AFA5;--faint:#7A746B;
+  --gold:#E8B84B;--gold-light:rgba(232,184,75,.12);
+  --sun:#E8763C;
+  --green:#25D366;
+  --font-display:'Playfair Display',Georgia,serif;
+  --font-body:'DM Sans','Helvetica Neue',sans-serif;
+  --r-sm:6px;--r-md:10px;--r-lg:16px;--r-xl:24px;--r-full:9999px;
+  --shadow-gold:0 4px 30px rgba(232,184,75,.35);
+}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.65;min-height:100vh;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;border:none;background:none;font:inherit}
+
+.bg-glow{position:fixed;border-radius:50%;pointer-events:none;z-index:0}
+.bg-glow.g1{width:800px;height:800px;top:-350px;right:-280px;background:radial-gradient(circle,rgba(232,184,75,.13) 0,transparent 65%)}
+.bg-glow.g2{width:600px;height:600px;bottom:-280px;left:-220px;background:radial-gradient(circle,rgba(232,118,60,.10) 0,transparent 65%)}
+
+.wrap{position:relative;z-index:1;max-width:620px;margin:0 auto;padding:40px 24px 60px;text-align:center}
+
+.topbar{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:28px}
+.logo{font-family:var(--font-display);font-size:22px;font-weight:800;letter-spacing:-.4px}
+.logo .dot{color:var(--gold)}
+
+.bf-badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#17150F;font-size:12px;font-weight:800;padding:7px 18px;border-radius:var(--r-full);margin-bottom:26px;letter-spacing:1px;text-transform:uppercase;box-shadow:var(--shadow-gold)}
+
+.discount-mega{font-family:var(--font-display);font-weight:800;line-height:.95;letter-spacing:-.03em;margin-bottom:6px}
+.discount-mega .num{font-size:clamp(4.5rem,22vw,7rem);color:var(--gold);display:block}
+.discount-mega .label{font-size:clamp(1.3rem,5vw,1.9rem);color:var(--text);display:block;margin-top:-6px}
+.discount-mega .asterisk{font-size:11px;color:var(--faint);display:block;margin-top:8px;font-family:var(--font-body)}
+
+.h1{font-family:var(--font-display);font-size:clamp(1.6rem,4.6vw,2.3rem);font-weight:800;line-height:1.2;letter-spacing:-.03em;margin:22px 0 14px}
+.h1 em{font-style:italic;color:var(--gold)}
+.sub{font-size:1.02rem;color:var(--muted);line-height:1.75;max-width:460px;margin:0 auto 32px}
+
+.deadline-strip{display:inline-flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border2);border-radius:var(--r-full);padding:10px 20px;margin-bottom:34px;font-size:13px;font-weight:600;color:var(--text)}
+.deadline-strip strong{color:var(--gold)}
+
+.stock-alert{display:flex;align-items:center;gap:10px;background:rgba(232,118,60,.1);border:1px solid rgba(232,118,60,.3);border-radius:var(--r-lg);padding:13px 16px;margin-bottom:30px;text-align:left}
+.stock-alert span.dot-live{width:8px;height:8px;border-radius:50%;background:var(--sun);flex-shrink:0;animation:pulse 1.4s infinite}
+@keyframes pulse{0%{opacity:1}50%{opacity:.3}100%{opacity:1}}
+.stock-alert-text{font-size:13px;color:var(--text);font-weight:500}
+.stock-alert-text strong{color:var(--sun)}
+
+.cta-wrap{margin-bottom:30px}
+.btn-cta{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:440px;margin:0 auto;background:var(--green);color:#fff;font-size:18px;font-weight:800;padding:20px 28px;border-radius:var(--r-full);box-shadow:0 8px 32px rgba(37,211,102,.35);transition:transform .2s,box-shadow .2s;letter-spacing:-.2px;position:relative;overflow:hidden}
+.btn-cta::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-20deg);animation:shimmer 2.6s infinite 1s}
+@keyframes shimmer{0%{left:-100%}100%{left:160%}}
+.btn-cta:hover{transform:translateY(-3px);box-shadow:0 12px 42px rgba(37,211,102,.45)}
+.btn-cta svg{width:24px;height:24px;fill:#fff;flex-shrink:0}
+.cta-note{font-size:12.5px;color:var(--faint);margin-top:12px}
+
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.cat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:16px 10px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.cat-icon{width:26px;height:26px}
+.cat-name{font-size:12.5px;font-weight:600;color:var(--text)}
+.cat-off{font-size:11px;color:var(--gold);font-weight:700}
+
+.cat-footnote{font-size:11px;color:var(--faint);margin-bottom:34px}
+
+.trust-row{display:flex;flex-direction:column;gap:10px;margin-bottom:34px;text-align:left;max-width:420px;margin-left:auto;margin-right:auto}
+.trust-item{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:13px 16px}
+.trust-icon{width:20px;height:20px;flex-shrink:0}
+.trust-text{font-size:13.5px;font-weight:500;color:var(--text)}
+.trust-text span{color:var(--muted);font-weight:400}
+
+.social-proof{padding-top:26px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.sp-avatars{display:flex}
+.sp-avatar{width:30px;height:30px;border-radius:50%;background:var(--surface2);border:2px solid var(--bg);margin-left:-8px;font-size:12px;display:flex;align-items:center;justify-content:center}
+.sp-avatars .sp-avatar:first-child{margin-left:0}
+.sp-text{font-size:12.5px;color:var(--muted);text-align:left}
+.sp-text strong{color:var(--text)}
+.stars{color:var(--gold);letter-spacing:1px;font-size:11px}
+
+.footer-note{margin-top:26px;font-size:11.5px;color:var(--faint);line-height:1.6}
+
+@media(max-width:480px){
+  .wrap{padding:32px 18px 48px}
+  .cat-grid{gap:8px}
+}
+</style>
+</head>
+<body>
+
+<div class="bg-glow g1"></div>
+<div class="bg-glow g2"></div>
+
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="logo">Vezo<span class="dot">.</span></div>
+  </div>
+
+  <div class="bf-badge">◆ Black Friday Vezo</div>
+
+  <div class="discount-mega">
+    <span class="num">70%</span>
+    <span class="label">OFF em itens selecionados</span>
+    <span class="asterisk">*poucas peças de cada modelo — estoque curto</span>
+  </div>
+
+  <h1 class="h1">Separamos as melhores peças com <em>até 70% OFF</em>. E são poucas.</h1>
+  <p class="sub">Óculos de sol, óculos de grau e armações da nossa coleção própria com desconto real — nos modelos selecionados para a Black Friday. Quando esgota, não tem reposição a tempo.</p>
+
+  <div class="deadline-strip">
+    ⏰ Termina <strong>30/11</strong> — fim do mês
+  </div>
+
+  <div class="stock-alert">
+    <span class="dot-live"></span>
+    <span class="stock-alert-text"><strong>Estoque baixo:</strong> os modelos com 70% OFF têm as menores quantidades da loja.</span>
+  </div>
+
+  <div class="cta-wrap">
+    <a class="btn-cta" href="#" id="whatsapp-cta">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Quero ver os modelos com desconto
+    </a>
+    <p class="cta-note">Resposta imediata com nossa consultora de estilo</p>
+  </div>
+
+  <div class="cat-grid">
+    <div class="cat-card">
+      <svg class="cat-icon" viewBox="0 0 48 24" fill="none" stroke="#E8B84B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+        <path d="M2 10 C2 10 6 4 12 4 C18 4 20 9 24 9 C28 9 30 4 36 4 C42 4 46 10 46 10" />
+        <path d="M2 10 C2 16 5 19 12 19 C17 19 19 15 20 11" />
+        <path d="M28 11 C29 15 31 19 36 19 C43 19 46 16 46 10" />
+        <line x1="20" y1="10" x2="28" y2="10" />
+      </svg>
+      <div class="cat-name">Óculos de Sol</div>
+      <div class="cat-off">até 70%*</div>
+    </div>
+    <div class="cat-card">
+      <svg class="cat-icon" viewBox="0 0 48 24" fill="none" stroke="#E8B84B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="7"/><circle cx="36" cy="12" r="7"/><line x1="19" y1="12" x2="29" y2="12"/>
+      </svg>
+      <div class="cat-name">Óculos de Grau</div>
+      <div class="cat-off">até 70%*</div>
+    </div>
+    <div class="cat-card">
+      <svg class="cat-icon" viewBox="0 0 24 24" fill="none" stroke="#E8B84B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="8" width="16" height="12" rx="2"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/>
+      </svg>
+      <div class="cat-name">Armações</div>
+      <div class="cat-off">até 70%*</div>
+    </div>
+  </div>
+  <p class="cat-footnote">*Desconto em itens selecionados de cada categoria, sujeito a estoque disponível.</p>
+
+  <div class="trust-row">
+    <div class="trust-item">
+      <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#E8B84B" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+      <div class="trust-text">Marca própria da região dos Lagos <span>— sem intermediário, por isso o preço cai tanto</span></div>
+    </div>
+    <div class="trust-item">
+      <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#E8B84B" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg>
+      <div class="trust-text">Desconto confirmado na hora, no WhatsApp <span>— sem letra miúda, sem pegadinha</span></div>
+    </div>
+    <div class="trust-item">
+      <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="#E8B84B" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+      <div class="trust-text">Estoque curto e baixo <span>— os modelos com desconto maior têm poucas unidades e esgotam primeiro</span></div>
+    </div>
+  </div>
+
+  <div class="social-proof">
+    <div class="sp-avatars">
+      <div class="sp-avatar">👩</div><div class="sp-avatar">👩‍🦰</div>
+      <div class="sp-avatar">👩‍🦱</div><div class="sp-avatar">👩‍🦳</div>
+    </div>
+    <div class="sp-text"><span class="stars">★★★★★</span><br><strong>+2.000 clientes</strong> já confiam na Vezo</div>
+  </div>
+
+  <p class="footer-note">🔒 Ao clicar, você será direcionado ao WhatsApp oficial da Vezo. Desconto de até 70% válido em itens selecionados, sujeito a estoque disponível, até 30/11.</p>
+
+</div>
+
+<script>
+var WPP='5522998403843';
+var msg='Olá! Vi a Black Friday da Vezo com até 70% OFF em itens selecionados e quero ver os modelos com desconto antes que esgote! 🔥🕶️';
+var url='https://wa.me/'+WPP+'?text='+encodeURIComponent(msg);
+document.getElementById('whatsapp-cta').setAttribute('href', url);
+document.getElementById('whatsapp-cta').addEventListener('click', function(){
+  if(typeof fbq!=='undefined')fbq('track','Lead',{content_name:'Black Friday CTA'});
+});
+</script>
+</body>
+</html>
