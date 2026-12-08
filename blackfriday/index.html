@@ -192,19 +192,20 @@ footer{padding:26px 0 110px;font-size:11.5px;color:var(--faint);text-align:cente
 var CONFIG = {
   whatsapp: '5522998403843',
   fimCampanha: '2026-12-24T23:59:59-03:00',    // fim real da campanha (Instagram: "vai só até 24/12")
-  // ❓ Prazo de produção das lentes: último dia para pedir e receber antes do Natal. Ex.: '2026-12-18'. null = esconde.
-  ultimoDiaProntoNatal: null,
-  // ❓ Vouchers realmente limitados por loja? Se sim, coloque o número real e atualize. null = esconde.
+  // Último dia para pedir e receber antes do Natal (confirmado pela Vezo em 08/12).
+  ultimoDiaProntoNatal: '2026-12-20',
+  // Vouchers são limitados (confirmado pela Vezo). Se souber quantos restam, coloque o número real aqui; null = mostra só "são limitados".
+  vouchersLimitados: true,
   vouchersRestantes: null,
-  // ❓ Valor normal do óculos de sol com grau (para a tabela). null = mostra só "GRÁTIS".
-  valorSolComGrau: null,
+  // Valor normal do óculos de sol com grau (confirmado: varia e pode passar de R$ 1.800).
+  valorSolComGrau: 'varia e pode passar de R$ 1.800',
   // Preço cheio das armações VEZO (Instagram: "de R$ 189 a R$ 289").
   faixaArmacao: 'de R$ 189 a R$ 289',
   seguidoresInstagram: '19,8 mil',
   // ❓ Valor estimado do lead por tipo de lente (vai no evento Lead do pixel). Ajuste com a Vezo.
   valorLead: { simples: 300, multifocal: 600, naosei: 300 },
-  // ❓ Confirmar com a Vezo: "modelos participantes" e se é cumulativo com outras promoções.
-  regulamento: 'Válido na compra de armação + lentes VEZO, até 24/12/2026, nas lojas VEZO de Iguaba Grande e São Pedro da Aldeia. O óculos de sol com grau é feito com o mesmo grau do óculos comprado, nos modelos participantes. Condições para cada tipo de lente confirmadas pela consultora no WhatsApp.'
+  // ❓ Ainda falta confirmar: se é cumulativo com outras promoções.
+  regulamento: 'Válido na compra de armação + lentes VEZO, inclusive multifocal, até 24/12/2026, nas lojas VEZO de Iguaba Grande e São Pedro da Aldeia. O óculos de sol com grau pode ser em qualquer armação de sol da loja e é feito com o mesmo grau do óculos comprado. Vouchers limitados. Para receber os óculos antes do Natal, faça o pedido até 20/12.'
 };
 </script>
 
@@ -357,8 +358,8 @@ var CONFIG = {
     <h2 class="h2">Perguntas frequentes</h2>
     <details><summary>Até quando vale o Natal em Dobro?</summary><p>Até 24/12/2026. Depois disso, o óculos de sol com grau volta a ser cobrado normalmente.</p></details>
     <details><summary>O óculos de sol vem mesmo com o meu grau?</summary><p>Sim. As lentes do óculos de sol são feitas com o mesmo grau do seu óculos de grau, no nosso próprio laboratório.</p></details>
-    <details><summary>Posso escolher a armação do óculos de sol?</summary><p>Pode, entre os modelos participantes. A consultora te mostra as opções e ajuda a escolher a que combina com o seu rosto.</p></details>
-    <details><summary>Lente multifocal participa?</summary><p>Escolha "Multifocal" ao gerar o voucher: a consultora confirma as condições para o seu tipo de lente no WhatsApp, antes de você ir à loja.</p></details>
+    <details><summary>Posso escolher a armação do óculos de sol?</summary><p>Pode escolher qualquer armação de sol da loja. A consultora te ajuda a achar a que combina com o seu rosto.</p></details>
+    <details><summary>Lente multifocal participa?</summary><p>Sim, multifocal também participa: você ganha o óculos de sol com o seu grau multifocal.</p></details>
     <details><summary>Ainda não tenho receita. E agora?</summary><p>Gere o voucher mesmo assim e marque "Não sei / preciso de receita". A consultora te orienta pelo WhatsApp.</p></details>
     <details><summary>Como uso o voucher?</summary><p>Mostre o código que chegou no seu WhatsApp na loja (ou mande para a consultora, se o atendimento for online).</p></details>
   </div>
@@ -447,12 +448,12 @@ var CONFIG = {
   if (C.ultimoDiaProntoNatal){
     var d = new Date(C.ultimoDiaProntoNatal+'T23:59:59-03:00');
     if (Date.now() <= d.getTime()){
-      document.getElementById('txtProntoNatal').innerHTML = 'Quer os dois óculos <strong>prontos para o Natal</strong>? Gere o voucher até <strong>' + pad(d.getDate()) + '/' + pad(d.getMonth()+1) + '</strong>.';
+      document.getElementById('txtProntoNatal').innerHTML = 'Quer os dois óculos <strong>prontos para o Natal</strong>? Faça seu pedido na loja até <strong>' + pad(d.getDate()) + '/' + pad(d.getMonth()+1) + '</strong>.';
       document.getElementById('alertProntoNatal').style.display='flex';
     }
   }
-  if (C.vouchersRestantes){
-    document.getElementById('txtVouchers').innerHTML = '<strong>Restam ' + C.vouchersRestantes + ' vouchers</strong> do Natal em Dobro.';
+  if (C.vouchersRestantes || C.vouchersLimitados){
+    document.getElementById('txtVouchers').innerHTML = C.vouchersRestantes ? '<strong>Restam ' + C.vouchersRestantes + ' vouchers</strong> do Natal em Dobro.' : '<strong>Os vouchers do Natal em Dobro são limitados.</strong> Garanta o seu antes que acabem.';
     document.getElementById('alertVouchers').style.display='flex';
   }
 
