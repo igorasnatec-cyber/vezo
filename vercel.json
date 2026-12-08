@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/natal", "destination": "/blackfriday/index.html" },
+    { "source": "/natal/", "destination": "/blackfriday/index.html" }
+  ]
+}
