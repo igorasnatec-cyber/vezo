@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Natal em Dobro VEZO — Compre seu óculos de grau e ganhe um óculos de sol com o seu grau</title>
 <meta name="description" content="Até 24/12: na compra da armação + lentes VEZO, você ganha um óculos de sol com o seu grau. Iguaba Grande e São Pedro da Aldeia.">
+<meta name="theme-color" content="#FBF8F6">
 <meta property="og:title" content="Natal em Dobro VEZO: 2 óculos pelo valor de 1">
 <meta property="og:description" content="Compre seu óculos de grau e ganhe um óculos de sol com o seu grau. Só até 24/12.">
+<meta property="og:image" content="https://vezo-ten.vercel.app/blackfriday/img/grau-e-sol.webp">
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -23,164 +25,201 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1346028030725126&ev=PageView&noscript=1"/></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+/* Linguagem visual Apple + identidade VEZO (rosé, nude e chocolate) */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#17100B;--surface:#22180F;--surface2:#2D2016;
-  --cream:#F6EFE6;--cream2:#EDE3D5;--ink:#22170F;
-  --border:rgba(255,255,255,.09);--border2:rgba(255,255,255,.16);
-  --text:#F7F1E8;--muted:#C2B6A6;--faint:#8D8173;
-  --gold:#E8B84B;--gold-soft:rgba(232,184,75,.14);
-  --red:#D2402F;--red-soft:rgba(210,64,47,.14);
-  --green:#25D366;
-  --display:'Playfair Display',Georgia,serif;
-  --body:'DM Sans','Helvetica Neue',Arial,sans-serif;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;
+  --ink:#1d1d1f;          /* texto principal (Apple) */
+  --ink2:#6e6e73;         /* texto secundário (Apple) */
+  --ink3:#86868b;
+  --bg:#ffffff;
+  --bg2:#f5f5f7;          /* cinza claro das seções Apple */
+  --nude:#F7F1ED;         /* nude VEZO */
+  --rose:#A9715B;         /* rosé VEZO (logo) para links e destaques */
+  --rose2:#C99A85;
+  --choc:#2E201A;         /* chocolate VEZO para botões */
+  --line:rgba(0,0,0,.08);
+  --red:#B3261E;
 }
-html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
-body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.47059;letter-spacing:-.022em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
-.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+.w{max-width:980px;margin:0 auto;padding:0 22px}
+.c{text-align:center}
 
-/* barra de prazo */
-.deadline-bar{position:sticky;top:0;z-index:30;background:var(--red);color:#fff;font-size:13px;font-weight:700;text-align:center;padding:9px 12px;letter-spacing:.1px}
-.deadline-bar .cd{font-variant-numeric:tabular-nums;background:rgba(0,0,0,.18);padding:2px 8px;border-radius:6px;margin-left:4px;white-space:nowrap}
+/* faixa de prazo (estilo ribbon Apple) */
+.ribbon{background:var(--bg2);font-size:13px;letter-spacing:-.01em;color:var(--ink);text-align:center;padding:11px 16px}
+.ribbon b{font-weight:600}
+.ribbon .cd{color:var(--rose);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* navegação local fixa */
+.lnav{position:sticky;top:0;z-index:30;background:rgba(251,248,246,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.lnav .in{max-width:980px;margin:0 auto;padding:0 16px;height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.brand img{width:30px;height:30px;border-radius:50%;mix-blend-mode:multiply}
+.lnav .meta{font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums;margin-left:auto;margin-right:10px;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--choc);color:#fff;border-radius:980px;font-size:17px;font-weight:400;letter-spacing:-.022em;padding:12px 24px;transition:background .2s,transform .15s}
+.pill:hover{background:#4A3429}
+.pill:active{transform:scale(.98)}
+.pill.sm{font-size:12px;padding:6px 14px;font-weight:500;letter-spacing:-.01em}
+.pill.lg{font-size:19px;padding:16px 30px;width:100%;max-width:380px}
+.link{color:var(--rose);font-size:17px}
+.link:after{content:" ›";font-size:1.1em}
 
 /* hero */
-.hero{position:relative;padding:22px 0 30px;text-align:center;background:radial-gradient(120% 70% at 50% 0%,rgba(232,184,75,.16) 0,transparent 60%)}
-.snow{position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20% 18%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 78% 12%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 62% 34%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 10% 46%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90% 52%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 35% 8%,#fff 50%,transparent 51%)}
-.logo{font-family:var(--display);font-size:24px;font-weight:800;letter-spacing:-.4px;margin-bottom:14px;position:relative}
-.logo span{color:var(--gold)}
-.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(232,184,75,.45);background:var(--gold-soft);color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:16px;position:relative}
-.h1{font-family:var(--display);font-weight:800;font-size:clamp(1.75rem,7.4vw,2.5rem);line-height:1.12;letter-spacing:-.03em;position:relative}
-.h1 em{font-style:italic;color:var(--gold)}
-.equation{display:flex;align-items:center;justify-content:center;gap:8px;margin:20px auto 6px;position:relative}
-.eq-item{background:var(--surface);border:1px solid var(--border2);border-radius:16px;padding:12px 8px 10px;width:42%;max-width:180px}
-.eq-item svg{width:100%;height:46px}
-.eq-item b{display:block;font-size:13px;line-height:1.25;margin-top:6px}
-.eq-item small{display:block;font-size:11.5px;color:var(--muted)}
-.eq-item.free{border-color:rgba(232,184,75,.6);background:linear-gradient(180deg,rgba(232,184,75,.14),var(--surface))}
-.eq-item.free small{color:var(--gold);font-weight:800;letter-spacing:.6px}
-.eq-plus{font-family:var(--display);font-size:28px;color:var(--gold);font-weight:800}
-.price-line{font-family:var(--display);font-size:clamp(1.35rem,5.6vw,1.7rem);font-weight:800;margin:14px 0 4px}
-.price-line u{text-decoration:none;color:var(--gold);border-bottom:3px solid var(--red)}
-.sub{color:var(--muted);font-size:15.5px;max-width:440px;margin:0 auto 20px}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:440px;margin:0 auto;background:var(--green);color:#fff;font-size:18px;font-weight:800;padding:18px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(37,211,102,.32);position:relative;overflow:hidden;transition:transform .15s}
-.btn:active{transform:scale(.98)}
-.btn::after{content:'';position:absolute;top:0;left:-100%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);transform:skewX(-20deg);animation:shine 2.8s infinite 1s}
-@keyframes shine{to{left:160%}}
-.btn svg{width:22px;height:22px;fill:#fff;flex-shrink:0}
-.btn-note{font-size:12.5px;color:var(--faint);margin-top:10px}
-.chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
-.chip{font-size:12px;font-weight:600;color:var(--cream2);background:var(--surface);border:1px solid var(--border);padding:6px 11px;border-radius:999px}
+.hero{background:var(--nude);padding:30px 0 0;text-align:center;overflow:hidden}
+.eyebrow{color:var(--rose);font-size:19px;font-weight:600;letter-spacing:.004em;margin-bottom:6px}
+.h1{font-size:36px;line-height:1.08;font-weight:700;letter-spacing:-.028em;max-width:760px;margin:0 auto}
+.h1 .soft{color:var(--rose)}
+.lead{font-size:17px;line-height:1.42;font-weight:400;letter-spacing:.006em;color:var(--ink);max-width:620px;margin:16px auto 0}
+.price{font-size:21px;font-weight:600;letter-spacing:-.02em;margin:16px 0 0}
+.price span{color:var(--rose)}
+.cta-row{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:20px}
+.fine-note{font-size:14px;color:var(--ink2)}
+.hero-img{margin:34px auto 0;max-width:560px;border-radius:28px 28px 0 0;overflow:hidden;aspect-ratio:720/855;background:#e9e1db}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+
+/* equação */
+.eq{display:flex;align-items:stretch;justify-content:center;gap:10px;margin:20px auto 0;max-width:520px}
+.eq .t{flex:1;background:#fff;border-radius:18px;padding:12px 10px;text-align:center}
+.eq .t small{display:block;font-size:12px;color:var(--ink2);margin-top:2px}
+.eq .t b{display:block;font-size:15px;font-weight:600;line-height:1.25}
+.eq .t.gift b{color:var(--rose)}
+.eq .plus{align-self:center;font-size:28px;font-weight:300;color:var(--ink3)}
+
+/* destaques curtos */
+.badges{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;color:var(--ink2)}
+.badges span:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--rose2);margin-right:8px;vertical-align:middle}
 
 /* seções */
-section{padding:34px 0}
-.sec-cream{background:var(--cream);color:var(--ink)}
-.kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:8px}
-.h2{font-family:var(--display);font-weight:800;font-size:clamp(1.45rem,6vw,1.9rem);line-height:1.18;letter-spacing:-.02em;margin-bottom:12px}
-.h2 em{font-style:italic;color:var(--red)}
-.sec-dark .h2 em{color:var(--gold)}
-.p{font-size:15.5px;color:inherit;opacity:.85;margin-bottom:14px}
+section{padding:72px 0}
+.alt{background:var(--bg2)}
+.nude{background:var(--nude)}
+.h2{font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.025em;text-align:center;max-width:720px;margin:0 auto}
+.h2 .soft{color:var(--ink2)}
+.sub{font-size:19px;line-height:1.42;color:var(--ink2);text-align:center;max-width:600px;margin:14px auto 0}
 
-/* tabela de valor */
-.stack{width:100%;border-collapse:collapse;margin:16px 0 8px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.06)}
-.stack th{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#7a6b5c;text-align:left;padding:10px 12px;background:var(--cream2)}
-.stack th:last-child,.stack td:last-child{text-align:right;white-space:nowrap}
-.stack td{padding:12px;border-top:1px solid #efe6da;font-size:14.5px;vertical-align:top}
-.stack td small{display:block;color:#8a7a69;font-size:12px}
-.stack .ok{color:#1f8a4c;font-weight:800}
-.stack .gift{color:var(--red);font-weight:800}
-.stack tr.total td{background:#FFF8EC;font-weight:800;font-size:15px}
-.fine{font-size:11.5px;color:#8a7a69}
+/* tabela de valor (estilo comparação Apple) */
+.stack{max-width:620px;margin:36px auto 0;background:#fff;border-radius:22px;padding:6px 24px}
+.alt .stack{background:#fff}
+.row{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .l{font-size:17px}
+.row .l small{display:block;font-size:14px;color:var(--ink2);margin-top:2px}
+.row .r{font-size:15px;font-weight:600;white-space:nowrap}
+.row .r.ok{color:var(--ink)}
+.row .r.gift{color:var(--rose)}
+.row.total .l,.row.total .r{font-size:19px;font-weight:700}
+.stack-note{font-size:12px;color:var(--ink3);text-align:center;margin-top:14px}
 
 /* motivo */
-.reason{background:var(--surface);border:1px solid var(--border2);border-left:4px solid var(--gold);border-radius:14px;padding:18px 16px;margin-top:8px}
-.reason p{font-size:15px;color:var(--cream2)}
-.reason strong{color:var(--gold)}
+.reason{max-width:700px;margin:0 auto;text-align:center}
+.quote{font-size:28px;line-height:1.25;font-weight:600;letter-spacing:-.02em;margin-top:18px}
+.quote .soft{color:var(--ink2);font-weight:600}
 
-/* usos */
-.uses{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.use{background:#fff;border-radius:14px;padding:14px 12px;border:1px solid #eadfce}
-.use .ic{font-size:22px}
-.use b{display:block;font-size:14.5px;margin-top:4px}
-.use span{font-size:13px;color:#6f6152}
+/* usos (tiles) */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:720px;margin:36px auto 0}
+.tile{background:#fff;border-radius:22px;padding:22px 18px}
+.tile svg{width:28px;height:28px;stroke:var(--rose);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tile b{display:block;font-size:17px;font-weight:600;margin-top:12px}
+.tile span{display:block;font-size:14px;color:var(--ink2);margin-top:2px}
+.photo-wide{max-width:720px;margin:12px auto 0;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#e9e1db}
+.photo-wide img{width:100%;height:100%;object-fit:cover}
 
 /* passos */
-.steps{counter-reset:s;display:flex;flex-direction:column;gap:10px;margin-top:12px}
-.step{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px}
-.step::before{counter-increment:s;content:counter(s);flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:800;display:flex;align-items:center;justify-content:center}
-.step b{display:block;font-size:15px}
-.step span{font-size:14px;color:var(--muted)}
+.steps{max-width:620px;margin:36px auto 0}
+.step{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.step .n{font-size:40px;line-height:1;font-weight:700;color:var(--rose2);min-width:30px;font-variant-numeric:tabular-nums}
+.step b{display:block;font-size:19px;font-weight:600}
+.step span{display:block;font-size:16px;color:var(--ink2);margin-top:4px}
 
-/* contagem */
-.countbox{background:linear-gradient(180deg,#2a1a12,#1d130d);border:1px solid rgba(210,64,47,.45);border-radius:18px;padding:22px 16px;text-align:center}
-.count{display:flex;justify-content:center;gap:8px;margin:14px 0}
-.count div{background:var(--bg);border:1px solid var(--border2);border-radius:12px;min-width:64px;padding:10px 6px}
-.count b{display:block;font-family:var(--display);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
-.count small{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--faint)}
-.loss{font-size:14.5px;color:var(--cream2)}
-.loss strong{color:#ff8a7a}
-.alert{display:none;align-items:center;gap:10px;background:var(--red-soft);border:1px solid rgba(210,64,47,.4);border-radius:12px;padding:11px 13px;margin-top:12px;text-align:left;font-size:13.5px}
-.alert .dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex-shrink:0;animation:pulse 1.4s infinite}
-@keyframes pulse{50%{opacity:.3}}
+/* contagem (números grandes estilo Apple) */
+.count{display:flex;justify-content:center;gap:28px;margin:30px 0 8px}
+.count div{text-align:center;min-width:60px}
+.count b{display:block;font-size:56px;line-height:1;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.count small{display:block;font-size:13px;color:var(--ink2);margin-top:6px}
+.loss{font-size:19px;text-align:center;max-width:560px;margin:18px auto 0}
+.loss strong{color:var(--red);font-weight:600}
+.loss2{font-size:15px;color:var(--ink2);text-align:center;max-width:520px;margin:10px auto 0}
+.alerts{max-width:520px;margin:22px auto 0;display:flex;flex-direction:column;gap:10px}
+.alert{display:none;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:14px 16px;font-size:15px;text-align:left}
+.alert .dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex-shrink:0;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
 
 /* lojas */
-.store{background:#fff;border:1px solid #eadfce;border-radius:16px;padding:16px;margin-top:12px}
-.store h3{font-family:var(--display);font-size:19px}
-.store p{font-size:14px;color:#6f6152;margin:4px 0 12px}
-.store-btns{display:flex;gap:8px}
-.store-btns a,.store-btns button{flex:1;text-align:center;font-size:13.5px;font-weight:700;padding:11px 8px;border-radius:999px}
-.s-map{border:1.5px solid #cdbca6;color:var(--ink)}
-.s-go{background:var(--ink);color:#fff}
+.stores{display:grid;grid-template-columns:1fr;gap:12px;max-width:620px;margin:36px auto 0}
+.store{background:#fff;border-radius:22px;padding:24px}
+.store h3{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.store p{font-size:16px;color:var(--ink2);margin:4px 0 16px}
+.store .acts{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 
 /* prova */
-.proof{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px}
-.proof .big{font-family:var(--display);font-size:30px;font-weight:800;color:var(--gold);line-height:1}
-.proof p{font-size:14px;color:var(--cream2)}
-.proof a{color:var(--gold);font-weight:700;text-decoration:underline}
+.proof{text-align:center}
+.proof .big{font-size:64px;line-height:1;font-weight:700;letter-spacing:-.03em}
+.proof p{font-size:19px;color:var(--ink2);max-width:520px;margin:10px auto 0}
 
 /* faq */
-details{background:#fff;border:1px solid #eadfce;border-radius:12px;padding:14px 16px;margin-top:8px}
-summary{font-weight:700;font-size:15px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq{max-width:700px;margin:30px auto 0}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-size:19px;font-weight:600}
 summary::-webkit-details-marker{display:none}
-summary::after{content:'+';color:var(--red);font-size:20px;line-height:1}
-details[open] summary::after{content:'–'}
-details p{font-size:14.5px;color:#5f5244;margin-top:8px}
+summary:after{content:"+";font-weight:300;font-size:26px;line-height:.8;color:var(--ink2)}
+details[open] summary:after{content:"−"}
+details p{font-size:17px;color:var(--ink2);margin-top:10px}
 
-.final{text-align:center}
-footer{padding:26px 0 110px;font-size:11.5px;color:var(--faint);text-align:center;line-height:1.6}
+footer{background:var(--bg2);padding:26px 0 110px;font-size:12px;line-height:1.5;color:var(--ink2)}
+footer p+p{margin-top:8px}
 
-/* barra fixa */
-.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(23,16,11,0),rgba(23,16,11,.96) 35%);transform:translateY(110%);transition:transform .25s}
-.sticky-cta.show{transform:none}
-.sticky-cta .btn{font-size:16px;padding:15px 18px}
+/* barra de botão fixa */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,246,.85);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky .in{max-width:420px;margin:0 auto}
+.sticky .pill{width:100%;padding:14px 20px}
 
-/* modal do voucher */
-.sheet-bg{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.62);display:none;align-items:flex-end;justify-content:center}
+/* folha do voucher */
+.sheet-bg{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.4);display:none;align-items:flex-end;justify-content:center}
 .sheet-bg.open{display:flex}
-.sheet{background:var(--cream);color:var(--ink);width:100%;max-width:560px;border-radius:22px 22px 0 0;padding:18px 20px calc(24px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;animation:up .25s ease}
-@keyframes up{from{transform:translateY(40px);opacity:0}}
-.sheet-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.progress{flex:1;height:5px;background:#e3d6c4;border-radius:9px;margin-right:12px;overflow:hidden}
-.progress i{display:block;height:100%;width:33%;background:var(--red);transition:width .25s}
-.close{font-size:26px;line-height:1;color:#7a6b5c;padding:4px 8px}
+.sheet{background:#fff;width:100%;max-width:520px;border-radius:22px 22px 0 0;padding:10px 22px calc(26px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;animation:up .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(60px);opacity:0}}
+.grab{width:36px;height:5px;border-radius:3px;background:#d2d2d7;margin:0 auto 12px}
+.sheet-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.progress{flex:1;height:4px;background:#e8e8ed;border-radius:4px;margin-right:14px;overflow:hidden}
+.progress i{display:block;height:100%;width:33%;background:var(--choc);transition:width .3s}
+.close{width:30px;height:30px;border-radius:50%;background:#e8e8ed;color:var(--ink2);font-size:18px;line-height:30px;text-align:center}
 .q{display:none}
 .q.on{display:block}
-.q h3{font-family:var(--display);font-size:22px;line-height:1.2;margin:6px 0 4px}
-.q .hint{font-size:13.5px;color:#7a6b5c;margin-bottom:14px}
-.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid #e3d6c4;border-radius:14px;padding:14px 16px;margin-bottom:9px;font-size:15.5px;font-weight:700;color:var(--ink)}
-.opt small{display:block;font-weight:500;font-size:13px;color:#7a6b5c}
-.opt:active,.opt.sel{border-color:var(--red);background:#fff5f2}
-.inp{width:100%;font:inherit;font-size:17px;padding:15px 16px;border-radius:14px;border:1.5px solid #d9c9b3;background:#fff;color:var(--ink);margin-bottom:12px}
-.inp:focus{outline:none;border-color:var(--red)}
-.voucher{border:2px dashed var(--red);border-radius:16px;padding:18px;text-align:center;background:#fff;margin:10px 0 14px}
-.voucher .vk{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);font-weight:800}
-.voucher .code{font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:1px;margin:6px 0}
-.voucher p{font-size:13px;color:#6f6152}
-.opening{font-size:14px;color:#6f6152;text-align:center;margin-bottom:10px}
-.err{color:var(--red);font-size:13px;margin:-6px 0 10px;display:none}
+.q h3{font-size:26px;line-height:1.15;font-weight:700;letter-spacing:-.02em;margin:12px 0 6px}
+.q .hint{font-size:15px;color:var(--ink2);margin-bottom:16px}
+.opt{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:var(--bg2);border-radius:14px;padding:16px 18px;margin-bottom:8px;font-size:17px;font-weight:500}
+.opt small{display:block;font-weight:400;font-size:14px;color:var(--ink2)}
+.opt:after{content:"›";font-size:24px;color:var(--ink3);margin-left:12px}
+.opt:active,.opt.sel{background:#ece6e2}
+.inp{width:100%;font:inherit;font-size:19px;padding:15px 16px;border-radius:14px;border:1px solid #d2d2d7;background:#fff;color:var(--ink);margin-bottom:12px;-webkit-appearance:none}
+.inp:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 4px rgba(169,113,91,.15)}
+.sheet .pill{width:100%}
+.voucher{border-radius:20px;padding:22px;text-align:center;background:var(--nude);margin:12px 0 16px}
+.voucher .vk{font-size:13px;font-weight:600;color:var(--rose);letter-spacing:.02em}
+.voucher .code{font-size:34px;font-weight:700;letter-spacing:.02em;margin:6px 0;font-variant-numeric:tabular-nums}
+.voucher p{font-size:14px;color:var(--ink2)}
+.opening{font-size:15px;color:var(--ink2);text-align:center;margin-bottom:12px}
+.err{color:var(--red);font-size:14px;margin:-4px 0 10px;display:none}
+.wa-ico{width:20px;height:20px;fill:#fff;flex-shrink:0}
+
+@media(min-width:734px){
+  .h1{font-size:64px}
+  .h2{font-size:48px}
+  .lead{font-size:24px}
+  .tiles{grid-template-columns:repeat(4,1fr)}
+  .stores{grid-template-columns:1fr 1fr}
+  .quote{font-size:34px}
+  .count b{font-size:72px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -209,198 +248,207 @@ var CONFIG = {
 };
 </script>
 
-<div class="deadline-bar" id="bar">🎄 Natal em Dobro termina 24/12 <span class="cd" id="barCd">—</span></div>
+<!-- 1. Prazo -->
+<div class="ribbon" id="bar"><b>Natal em Dobro</b> termina em 24/12. <span class="cd" id="barCd">—</span></div>
 
+<nav class="lnav">
+  <div class="in">
+    <div class="brand"><img src="/blackfriday/img/logo.webp" alt="" width="30" height="30">Vezo</div>
+    <span class="meta" id="navCd"></span>
+    <button class="pill sm open-sheet" data-src="nav" type="button">Gerar voucher</button>
+  </div>
+</nav>
+
+<!-- 2. Oferta -->
 <header class="hero">
-  <div class="snow"></div>
-  <div class="wrap">
-    <div class="logo">VEZO<span>.</span></div>
-    <div class="badge">🎁 Natal em Dobro · só até 24/12</div>
-    <h1 class="h1">Compre seu óculos de grau e <em>ganhe um óculos de sol com o seu grau.</em></h1>
+  <div class="w">
+    <p class="eyebrow">Natal em Dobro · só até 24/12</p>
+    <h1 class="h1">Compre seu óculos de grau. <span class="soft">Ganhe um óculos de sol com o seu grau.</span></h1>
 
-    <div class="equation" aria-label="Óculos de grau mais óculos de sol com grau">
-      <div class="eq-item">
-        <svg viewBox="0 0 120 46" fill="none" stroke="#F6EFE6" stroke-width="3" stroke-linecap="round"><rect x="8" y="10" width="40" height="28" rx="12"/><rect x="72" y="10" width="40" height="28" rx="12"/><path d="M48 20c4-5 20-5 24 0"/><path d="M8 16L2 13M112 16l6-3"/></svg>
-        <b>Seu óculos de grau</b><small>armação + lentes VEZO</small>
-      </div>
-      <div class="eq-plus">+</div>
-      <div class="eq-item free">
-        <svg viewBox="0 0 120 46" fill="none" stroke="#E8B84B" stroke-width="3" stroke-linecap="round"><path d="M6 12h46l-3 16c-1 7-6 11-14 11H24c-8 0-13-4-15-11z" fill="#3a2a1c"/><path d="M68 12h46l-3 16c-1 7-6 11-14 11H86c-8 0-13-4-15-11z" fill="#3a2a1c"/><path d="M52 16c4-4 12-4 16 0"/></svg>
-        <b>Óculos de sol com seu grau</b><small>DE PRESENTE</small>
-      </div>
+    <div class="eq" aria-label="Óculos de grau mais óculos de sol com grau">
+      <div class="t"><b>Seu óculos de grau</b><small>armação + lentes VEZO</small></div>
+      <div class="plus">+</div>
+      <div class="t gift"><b>Óculos de sol com seu grau</b><small>de presente</small></div>
     </div>
 
-    <p class="price-line">2 óculos completos <u>pelo valor de 1</u></p>
-    <p class="sub">Um para a rotina, outro para o sol da Região dos Lagos. Gere seu voucher de Natal agora e escolha os dois modelos com a nossa consultora.</p>
+    <p class="price">2 óculos completos <span>pelo valor de 1.</span></p>
+    <p class="lead">Um para a rotina, outro para o sol da Região dos Lagos. Gere seu voucher de Natal e escolha os dois modelos com a nossa consultora.</p>
 
-    <button class="btn open-sheet" data-src="hero" type="button">
-      <svg viewBox="0 0 24 24"><path d="M20 7h-2.2A3 3 0 0 0 12 4.4 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7h1a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zM15 6a1 1 0 1 1 0 2h-2a1 1 0 0 1 1-1 1 1 0 0 1 1-1zM9 6a1 1 0 0 1 1 1 1 1 0 0 1 1 1H9a1 1 0 1 1 0-2zm-4 4V9h6v1zm2 2h4v7H7zm10 7h-4v-7h4zm2-9h-6V9h6z"/></svg>
-      Quero meu voucher de Natal
-    </button>
-    <p class="btn-note">Leva 20 segundos · o voucher chega no seu WhatsApp</p>
-
-    <div class="chips">
-      <span class="chip">🔬 Lentes fabricadas pela VEZO</span>
-      <span class="chip">🤎 Consultoria de rosto grátis</span>
-      <span class="chip">📍 Iguaba e São Pedro</span>
+    <div class="cta-row">
+      <button class="pill lg open-sheet" data-src="hero" type="button">Quero meu voucher de Natal</button>
+      <span class="fine-note">Leva 20 segundos. O voucher chega no seu WhatsApp.</span>
     </div>
+
+    <div class="badges">
+      <span>Lentes fabricadas pela VEZO</span>
+      <span>Consultoria de rosto grátis</span>
+      <span>Iguaba e São Pedro</span>
+    </div>
+
+    <div class="hero-img"><img src="/blackfriday/img/grau-e-sol.webp" alt="Óculos de grau e óculos de sol com grau da VEZO" width="720" height="855"></div>
   </div>
 </header>
 
-<section class="sec-cream">
-  <div class="wrap">
-    <div class="kicker">O que você leva</div>
-    <h2 class="h2">Você paga <em>um</em>. Sai da loja com <em>dois.</em></h2>
-    <table class="stack">
-      <thead><tr><th>O que está incluso</th><th>Você paga</th></tr></thead>
-      <tbody>
-        <tr><td>Armação VEZO de acetato<small id="faixaArm">preço normal de R$ 189 a R$ 289</small></td><td class="ok">✓ 1º óculos</td></tr>
-        <tr><td>Lentes de grau feitas no nosso laboratório</td><td class="ok">✓ 1º óculos</td></tr>
-        <tr><td>Óculos de sol com o seu grau<small id="valorSol" style="display:none"></small></td><td class="gift">GRÁTIS</td></tr>
-        <tr><td>Consultoria para escolher a armação certa para o seu rosto</td><td class="gift">GRÁTIS</td></tr>
-        <tr class="total"><td>Total</td><td>só o 1º óculos</td></tr>
-      </tbody>
-    </table>
-    <p class="fine">Condições no regulamento, no fim da página.</p>
-  </div>
-</section>
-
-<section class="sec-dark">
-  <div class="wrap">
-    <div class="kicker" style="color:var(--gold)">Sem pegadinha</div>
-    <h2 class="h2">Por que a VEZO consegue <em>dar o segundo óculos?</em></h2>
-    <div class="reason">
-      <p>Porque <strong>a gente fabrica as próprias lentes</strong>. Sem intermediário, o custo do segundo par cabe no nosso Natal. Isso não dá para manter o ano inteiro: <strong>por isso a campanha acaba no dia 24/12</strong>.</p>
+<!-- 3. O que você leva -->
+<section class="alt">
+  <div class="w">
+    <h2 class="h2">Você paga um. <span class="soft">Sai da loja com dois.</span></h2>
+    <div class="stack">
+      <div class="row"><div class="l">Armação VEZO de acetato<small id="faixaArm">preço normal de R$ 189 a R$ 289</small></div><div class="r ok">1º óculos</div></div>
+      <div class="row"><div class="l">Lentes de grau feitas no nosso laboratório</div><div class="r ok">1º óculos</div></div>
+      <div class="row"><div class="l">Óculos de sol com o seu grau<small id="valorSol" style="display:none"></small></div><div class="r gift">Grátis</div></div>
+      <div class="row"><div class="l">Consultoria para escolher a armação certa para o seu rosto</div><div class="r gift">Grátis</div></div>
+      <div class="row total"><div class="l">Total</div><div class="r">Só o 1º óculos</div></div>
     </div>
+    <p class="stack-note">Condições no regulamento, no fim da página.</p>
   </div>
 </section>
 
-<section class="sec-cream">
-  <div class="wrap">
-    <div class="kicker">Um para cada momento</div>
-    <h2 class="h2">Quem tem um óculos só <em>vive tirando e colocando.</em></h2>
-    <p class="p">Com o de grau e o de sol com grau, você enxerga bem o dia todo, dentro e fora de casa.</p>
-    <div class="uses">
-      <div class="use"><div class="ic">🚗</div><b>Dirigir no sol</b><span>sem forçar a vista na estrada</span></div>
-      <div class="use"><div class="ic">🏖️</div><b>Praia e lagoa</b><span>enxergando de verdade</span></div>
-      <div class="use"><div class="ic">💻</div><b>Trabalho e celular</b><span>o de grau na rotina</span></div>
-      <div class="use"><div class="ic">🎄</div><b>Festas de fim de ano</b><span>visual novo nas fotos</span></div>
+<!-- 4. Motivo -->
+<section>
+  <div class="w reason">
+    <p class="eyebrow">Sem pegadinha</p>
+    <h2 class="h2">Por que a VEZO consegue dar o segundo óculos?</h2>
+    <p class="quote">Porque a gente fabrica as próprias lentes. <span class="soft">Sem intermediário, o custo do segundo par cabe no nosso Natal. Isso não dá para manter o ano inteiro: por isso a campanha acaba no dia 24/12.</span></p>
+  </div>
+</section>
+
+<!-- 5. Um para cada momento -->
+<section class="nude">
+  <div class="w">
+    <h2 class="h2">Quem tem um óculos só <span class="soft">vive tirando e colocando.</span></h2>
+    <p class="sub">Com o de grau e o de sol com grau, você enxerga bem o dia todo, dentro e fora de casa.</p>
+    <div class="tiles">
+      <div class="tile"><svg viewBox="0 0 24 24"><path d="M5 17h14M6 17l1.5-5h9L18 17"/><circle cx="8" cy="17.5" r="1.5"/><circle cx="16" cy="17.5" r="1.5"/><path d="M12 3v2M5.6 5.6 7 7M18.4 5.6 17 7"/></svg><b>Dirigir no sol</b><span>sem forçar a vista na estrada</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><circle cx="17" cy="6" r="2.5"/><path d="M2 16c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 20c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg><b>Praia e lagoa</b><span>enxergando de verdade</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>Trabalho e celular</b><span>o de grau na rotina</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><path d="M12 3l3 5h-2l3 5h-2l3 5H7l3-5H8l3-5H9z"/><path d="M12 18v3"/></svg><b>Festas de fim de ano</b><span>visual novo nas fotos</span></div>
     </div>
+    <div class="photo-wide"><img src="/blackfriday/img/dois-em-um.webp" alt="Óculos de grau e de sol na loja VEZO" width="900" height="1125" loading="lazy"></div>
   </div>
 </section>
 
-<section class="sec-dark">
-  <div class="wrap">
-    <div class="kicker" style="color:var(--gold)">Como funciona</div>
-    <h2 class="h2">3 passos até os <em>seus dois óculos</em></h2>
+<!-- 6. Como funciona -->
+<section>
+  <div class="w">
+    <p class="eyebrow c">Como funciona</p>
+    <h2 class="h2">3 passos até os seus dois óculos.</h2>
     <div class="steps">
-      <div class="step"><div><b>Gere seu voucher aqui</b><span>Escolha a loja e o tipo de lente. O código vai para o seu WhatsApp.</span></div></div>
-      <div class="step"><div><b>Escolha com a consultora</b><span>Na loja ou pelo WhatsApp, ela te ajuda a achar a armação de grau e a de sol que combinam com o seu rosto.</span></div></div>
-      <div class="step"><div><b>Retire os dois óculos</b><span>As lentes são feitas no nosso laboratório, com o seu grau nos dois.</span></div></div>
+      <div class="step"><div class="n">1</div><div><b>Gere seu voucher aqui</b><span>Escolha a loja e o tipo de lente. O código vai para o seu WhatsApp.</span></div></div>
+      <div class="step"><div class="n">2</div><div><b>Escolha com a consultora</b><span>Na loja ou pelo WhatsApp, ela te ajuda a achar a armação de grau e a de sol que combinam com o seu rosto.</span></div></div>
+      <div class="step"><div class="n">3</div><div><b>Retire os dois óculos</b><span>As lentes são feitas no nosso laboratório, com o seu grau nos dois.</span></div></div>
     </div>
   </div>
 </section>
 
-<section class="sec-dark" style="padding-top:6px">
-  <div class="wrap">
-    <div class="countbox">
-      <div class="kicker">⏰ Tempo restante do Natal em Dobro</div>
-      <div class="count" id="count">
-        <div><b id="cd-d">--</b><small>dias</small></div>
-        <div><b id="cd-h">--</b><small>horas</small></div>
-        <div><b id="cd-m">--</b><small>min</small></div>
-        <div><b id="cd-s">--</b><small>seg</small></div>
-      </div>
-      <p class="loss">Depois de <strong>24/12</strong>, o óculos de sol com grau <strong>volta a ser cobrado</strong>.</p>
-      <p class="loss" style="margin-top:8px;font-size:13.5px;color:var(--muted)">As lentes são feitas uma a uma no nosso laboratório: quanto antes você garantir o voucher, antes seus dois óculos ficam prontos para as festas.</p>
+<!-- 7. Contagem e urgência -->
+<section class="alt">
+  <div class="w c">
+    <p class="eyebrow">Tempo restante do Natal em Dobro</p>
+    <div class="count" id="count">
+      <div><b id="cd-d">--</b><small>dias</small></div>
+      <div><b id="cd-h">--</b><small>horas</small></div>
+      <div><b id="cd-m">--</b><small>min</small></div>
+      <div><b id="cd-s">--</b><small>seg</small></div>
+    </div>
+    <p class="loss">Depois de 24/12, o óculos de sol com grau <strong>volta a ser cobrado</strong>.</p>
+    <p class="loss2">As lentes são feitas uma a uma no nosso laboratório: quanto antes você garantir o voucher, antes seus dois óculos ficam prontos para as festas.</p>
+    <div class="alerts">
       <div class="alert" id="alertProntoNatal"><span class="dot"></span><span id="txtProntoNatal"></span></div>
       <div class="alert" id="alertVouchers"><span class="dot"></span><span id="txtVouchers"></span></div>
-      <div style="margin-top:18px"><button class="btn open-sheet" data-src="contagem" type="button">Garantir meu voucher agora</button></div>
     </div>
+    <div class="cta-row"><button class="pill lg open-sheet" data-src="contagem" type="button">Garantir meu voucher agora</button></div>
   </div>
 </section>
 
-<section class="sec-cream">
-  <div class="wrap">
-    <div class="kicker">Nossas lojas</div>
-    <h2 class="h2">Escolha a VEZO <em>mais perto de você</em></h2>
-    <div class="store">
-      <h3>Iguaba Grande</h3>
-      <p>📍 Na estação</p>
-      <div class="store-btns">
-        <a class="s-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%C3%93ticas+Vezo+Iguaba+Grande">Como chegar</a>
-        <button class="s-go open-sheet" data-src="loja" data-loja="Iguaba Grande" type="button">Voucher p/ esta loja</button>
+<!-- 8. Lojas -->
+<section>
+  <div class="w">
+    <h2 class="h2">Escolha a VEZO <span class="soft">mais perto de você.</span></h2>
+    <div class="stores">
+      <div class="store">
+        <h3>Iguaba Grande</h3>
+        <p>Na estação</p>
+        <div class="acts">
+          <button class="pill sm open-sheet" data-src="loja" data-loja="Iguaba Grande" type="button">Voucher para esta loja</button>
+          <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%C3%93ticas+Vezo+Iguaba+Grande">Como chegar</a>
+        </div>
+      </div>
+      <div class="store">
+        <h3>São Pedro da Aldeia</h3>
+        <p>Rua Duque de Caxias, 100, Centro, pertinho da escola Feliciano Sodré</p>
+        <div class="acts">
+          <button class="pill sm open-sheet" data-src="loja" data-loja="São Pedro da Aldeia" type="button">Voucher para esta loja</button>
+          <a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Duque+de+Caxias+100+S%C3%A3o+Pedro+da+Aldeia+RJ">Como chegar</a>
+        </div>
       </div>
     </div>
-    <div class="store">
-      <h3>São Pedro da Aldeia</h3>
-      <p>📍 Rua Duque de Caxias, 100, Centro (pertinho da escola Feliciano Sodré)</p>
-      <div class="store-btns">
-        <a class="s-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Duque+de+Caxias+100+S%C3%A3o+Pedro+da+Aldeia+RJ">Como chegar</a>
-        <button class="s-go open-sheet" data-src="loja" data-loja="São Pedro da Aldeia" type="button">Voucher p/ esta loja</button>
-      </div>
+  </div>
+</section>
+
+<!-- 9. Prova -->
+<section class="nude">
+  <div class="w proof">
+    <div class="big" id="segs">19,8 mil</div>
+    <p>pessoas acompanham a VEZO no Instagram. Veja clientes reais usando os nossos óculos.</p>
+    <p style="margin-top:14px"><a class="link" href="https://www.instagram.com/oticasvezo/" target="_blank" rel="noopener">@oticasvezo</a></p>
+  </div>
+</section>
+
+<!-- 10. Dúvidas -->
+<section>
+  <div class="w">
+    <h2 class="h2">Perguntas frequentes.</h2>
+    <div class="faq">
+      <details><summary>Até quando vale o Natal em Dobro?</summary><p>Até 24/12/2026. Depois disso, o óculos de sol com grau volta a ser cobrado normalmente.</p></details>
+      <details><summary>O óculos de sol vem mesmo com o meu grau?</summary><p>Sim. As lentes do óculos de sol são feitas com o mesmo grau do seu óculos de grau, no nosso próprio laboratório.</p></details>
+      <details><summary>Posso escolher a armação do óculos de sol?</summary><p>Pode escolher qualquer armação de sol da loja. A consultora te ajuda a achar a que combina com o seu rosto.</p></details>
+      <details><summary>Lente multifocal participa?</summary><p>Sim, multifocal também participa: você ganha o óculos de sol com o seu grau multifocal.</p></details>
+      <details><summary>Ainda não tenho receita. E agora?</summary><p>Gere o voucher mesmo assim e marque "Não sei / preciso de receita". A consultora te orienta pelo WhatsApp.</p></details>
+      <details><summary>Como uso o voucher?</summary><p>Mostre o código que chegou no seu WhatsApp na loja (ou mande para a consultora, se o atendimento for online).</p></details>
     </div>
   </div>
 </section>
 
-<section class="sec-dark">
-  <div class="wrap">
-    <div class="proof">
-      <div class="big" id="segs">19,8 mil</div>
-      <p>pessoas acompanham a VEZO no Instagram. Veja clientes reais usando os nossos óculos em <a href="https://www.instagram.com/oticasvezo/" target="_blank" rel="noopener">@oticasvezo</a>.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec-cream">
-  <div class="wrap">
-    <div class="kicker">Dúvidas</div>
-    <h2 class="h2">Perguntas frequentes</h2>
-    <details><summary>Até quando vale o Natal em Dobro?</summary><p>Até 24/12/2026. Depois disso, o óculos de sol com grau volta a ser cobrado normalmente.</p></details>
-    <details><summary>O óculos de sol vem mesmo com o meu grau?</summary><p>Sim. As lentes do óculos de sol são feitas com o mesmo grau do seu óculos de grau, no nosso próprio laboratório.</p></details>
-    <details><summary>Posso escolher a armação do óculos de sol?</summary><p>Pode escolher qualquer armação de sol da loja. A consultora te ajuda a achar a que combina com o seu rosto.</p></details>
-    <details><summary>Lente multifocal participa?</summary><p>Sim, multifocal também participa: você ganha o óculos de sol com o seu grau multifocal.</p></details>
-    <details><summary>Ainda não tenho receita. E agora?</summary><p>Gere o voucher mesmo assim e marque "Não sei / preciso de receita". A consultora te orienta pelo WhatsApp.</p></details>
-    <details><summary>Como uso o voucher?</summary><p>Mostre o código que chegou no seu WhatsApp na loja (ou mande para a consultora, se o atendimento for online).</p></details>
-  </div>
-</section>
-
-<section class="sec-dark final">
-  <div class="wrap">
-    <h2 class="h2">Dois óculos pelo valor de um. <em>Só até 24/12.</em></h2>
-    <p class="p" style="color:var(--muted)">Gere seu voucher agora e garanta o óculos de sol com o seu grau de presente.</p>
-    <button class="btn open-sheet" data-src="final" type="button">Quero meu voucher de Natal</button>
+<!-- 11. Fechamento -->
+<section class="alt">
+  <div class="w c">
+    <h2 class="h2">Dois óculos pelo valor de um. <span class="soft">Só até 24/12.</span></h2>
+    <p class="sub">Gere seu voucher agora e garanta o óculos de sol com o seu grau de presente.</p>
+    <div class="cta-row"><button class="pill lg open-sheet" data-src="final" type="button">Quero meu voucher de Natal</button></div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">
+  <div class="w">
     <p id="regulamento"></p>
-    <p style="margin-top:10px">🔒 Seus dados são usados só para enviar o voucher e o atendimento no WhatsApp oficial da VEZO.</p>
+    <p>Seus dados são usados só para enviar o voucher e o atendimento no WhatsApp oficial da VEZO.</p>
+    <p>Óticas VEZO · Iguaba Grande · São Pedro da Aldeia</p>
   </div>
 </footer>
 
-<div class="sticky-cta" id="sticky"><button class="btn open-sheet" data-src="barra" type="button">🎁 Quero meu voucher de Natal</button></div>
+<div class="sticky" id="sticky"><div class="in"><button class="pill open-sheet" data-src="barra" type="button">Quero meu voucher de Natal</button></div></div>
 
-<!-- MODAL DO VOUCHER -->
+<!-- FOLHA DO VOUCHER -->
 <div class="sheet-bg" id="sheetBg" role="dialog" aria-modal="true" aria-label="Gerar voucher de Natal">
   <div class="sheet">
+    <div class="grab"></div>
     <div class="sheet-top"><div class="progress"><i id="prog"></i></div><button class="close" id="closeSheet" aria-label="Fechar">×</button></div>
 
     <div class="q on" data-q="loja">
       <h3>Em qual loja você quer usar o voucher?</h3>
       <p class="hint">Você pode mudar depois, é só avisar a consultora.</p>
-      <button class="opt" data-v="Iguaba Grande" type="button">📍 Iguaba Grande<small>na estação</small></button>
-      <button class="opt" data-v="São Pedro da Aldeia" type="button">📍 São Pedro da Aldeia<small>Rua Duque de Caxias, 100, Centro</small></button>
-      <button class="opt" data-v="Atendimento online" type="button">💬 Prefiro atendimento online<small>a consultora me ajuda pelo WhatsApp</small></button>
+      <button class="opt" data-v="Iguaba Grande" type="button"><span>Iguaba Grande<small>Na estação</small></span></button>
+      <button class="opt" data-v="São Pedro da Aldeia" type="button"><span>São Pedro da Aldeia<small>Rua Duque de Caxias, 100, Centro</small></span></button>
+      <button class="opt" data-v="Atendimento online" type="button"><span>Prefiro atendimento online<small>A consultora me ajuda pelo WhatsApp</small></span></button>
     </div>
 
     <div class="q" data-q="lente">
       <h3>Qual é o seu tipo de lente?</h3>
       <p class="hint">Assim a consultora já separa as opções certas para você.</p>
-      <button class="opt" data-v="simples" type="button">👓 Visão simples<small>só para perto ou só para longe</small></button>
-      <button class="opt" data-v="multifocal" type="button">🔭 Multifocal<small>perto e longe na mesma lente</small></button>
-      <button class="opt" data-v="naosei" type="button">🤔 Não sei / preciso de receita<small>a consultora te orienta</small></button>
+      <button class="opt" data-v="simples" type="button"><span>Visão simples<small>Só para perto ou só para longe</small></span></button>
+      <button class="opt" data-v="multifocal" type="button"><span>Multifocal<small>Perto e longe na mesma lente</small></span></button>
+      <button class="opt" data-v="naosei" type="button"><span>Não sei / preciso de receita<small>A consultora te orienta</small></span></button>
     </div>
 
     <div class="q" data-q="nome">
@@ -408,19 +456,19 @@ var CONFIG = {
       <p class="hint">Seu primeiro nome, para a consultora te chamar certinho.</p>
       <input class="inp" id="nome" type="text" autocomplete="given-name" placeholder="Seu nome" maxlength="40">
       <p class="err" id="errNome">Digite seu nome para gerar o voucher.</p>
-      <button class="btn" id="gerar" type="button">Gerar meu voucher</button>
+      <button class="pill" id="gerar" type="button">Gerar meu voucher</button>
     </div>
 
     <div class="q" data-q="voucher">
-      <h3>Pronto, <span id="vNome"></span>! 🎄</h3>
+      <h3>Pronto, <span id="vNome"></span>.</h3>
       <div class="voucher">
         <div class="vk">Natal em Dobro VEZO</div>
         <div class="code" id="vCode">VEZO-NATAL</div>
         <p id="vInfo"></p>
       </div>
       <p class="opening" id="opening">Abrindo o seu WhatsApp para enviar o voucher…</p>
-      <a class="btn" id="wppBtn" href="#" target="_self">
-        <svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"/></svg>
+      <a class="pill" id="wppBtn" href="#" target="_self" style="width:100%">
+        <svg class="wa-ico" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.49-8.41z"/></svg>
         Enviar voucher no WhatsApp
       </a>
     </div>
@@ -448,12 +496,12 @@ var CONFIG = {
   if (C.ultimoDiaProntoNatal){
     var d = new Date(C.ultimoDiaProntoNatal+'T23:59:59-03:00');
     if (Date.now() <= d.getTime()){
-      document.getElementById('txtProntoNatal').innerHTML = 'Quer os dois óculos <strong>prontos para o Natal</strong>? Faça seu pedido na loja até <strong>' + pad(d.getDate()) + '/' + pad(d.getMonth()+1) + '</strong>.';
+      document.getElementById('txtProntoNatal').innerHTML = 'Quer os dois óculos <b>prontos para o Natal</b>? Faça seu pedido na loja até <b>' + pad(d.getDate()) + '/' + pad(d.getMonth()+1) + '</b>.';
       document.getElementById('alertProntoNatal').style.display='flex';
     }
   }
   if (C.vouchersRestantes || C.vouchersLimitados){
-    document.getElementById('txtVouchers').innerHTML = C.vouchersRestantes ? '<strong>Restam ' + C.vouchersRestantes + ' vouchers</strong> do Natal em Dobro.' : '<strong>Os vouchers do Natal em Dobro são limitados.</strong> Garanta o seu antes que acabem.';
+    document.getElementById('txtVouchers').innerHTML = C.vouchersRestantes ? '<b>Restam ' + C.vouchersRestantes + ' vouchers</b> do Natal em Dobro.' : '<b>Os vouchers do Natal em Dobro são limitados.</b> Garanta o seu antes que acabem.';
     document.getElementById('alertVouchers').style.display='flex';
   }
 
@@ -463,7 +511,9 @@ var CONFIG = {
     var d = Math.floor(ms/864e5), h = Math.floor(ms%864e5/36e5), m = Math.floor(ms%36e5/6e4), s = Math.floor(ms%6e4/1e3);
     document.getElementById('cd-d').textContent = d; document.getElementById('cd-h').textContent = pad(h);
     document.getElementById('cd-m').textContent = pad(m); document.getElementById('cd-s').textContent = pad(s);
-    document.getElementById('barCd').textContent = ms ? (d>0 ? 'faltam '+d+'d '+pad(h)+'h '+pad(m)+'m' : 'faltam '+pad(h)+':'+pad(m)+':'+pad(s)) : 'encerrado';
+    var txt = ms ? (d>0 ? 'Faltam ' + d + 'd ' + pad(h) + 'h ' + pad(m) + 'min' : 'Faltam ' + pad(h) + ':' + pad(m) + ':' + pad(s)) : 'Encerrado';
+    document.getElementById('barCd').textContent = txt;
+    document.getElementById('navCd').textContent = ms ? (d>0 ? d + 'd ' + pad(h) + 'h' : pad(h) + ':' + pad(m) + ':' + pad(s)) : '';
     if (!ms) {
       document.getElementById('bar').textContent = 'O Natal em Dobro terminou em 24/12. Fale com a VEZO para ver as ofertas atuais.';
     }
@@ -472,8 +522,8 @@ var CONFIG = {
 
   std('ViewContent', {content_name:'Natal em Dobro'});
 
-  // barra fixa depois do hero
-  var hero = document.querySelector('.hero'), sticky = document.getElementById('sticky');
+  // barra fixa depois do topo
+  var hero = document.querySelector('.cta-row'), sticky = document.getElementById('sticky');
   window.addEventListener('scroll', function(){
     var past = hero.getBoundingClientRect().bottom < 0;
     var bgOpen = document.getElementById('sheetBg').classList.contains('open');
